@@ -1,0 +1,22 @@
+[
+  {
+    "id": "whole_deck",
+    "prompt": "这是我这节课的课件，假如你是大学老师，请按课件详细讲完整节课。我懂基本微积分，但没有学过拉普拉斯变换。",
+    "attachments": ["../fixtures/rc-lecture.md"]
+  },
+  {
+    "id": "selected_slides",
+    "prompt": "请详细讲这份课件的第 2–3 页。我主要想弄懂方程怎么建立，以及为什么一个时间常数后不是终值的 63.2%。",
+    "attachments": ["../fixtures/rc-lecture.md"]
+  },
+  {
+    "id": "continue_lesson",
+    "prompt": "刚才我们已经讲完这份课件的第 1–3 页，包括 RC 建模和时间常数。请接着讲，先讲完剩下的课件内容。",
+    "attachments": ["../fixtures/rc-lecture.md"]
+  },
+  {
+    "id": "specific_step",
+    "prompt": "这节大学电路课里，第 2 页为什么能从 KVL 那一行写出带 dv_C/dt 的式子？我就问这一步。",
+    "attachments": ["../fixtures/rc-lecture.md"]
+  }
+]

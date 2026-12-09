@@ -20,17 +20,14 @@
   "requests": 10,
   "skill_sha256": {
     "agents/openai.yaml": "9f8a11619f536296c875dce543563708c239ce674ec88143a27f577011f3d8bd",
-    "references/problem-solving.md": "3a6d306a03ac03ce2807c1fae3c48f322c5ea2d3f891c585c3ffc53eed9d8d7b",
-    "references/review.md": "ccd16b6ab9544ef1541d54599ad48fc8b531ec068f8943943383c57df4ce620e",
-    "references/teaching.md": "63f913f552171bcc74f5bf0758871bbae25918c33a32d9b067a797fbd4142528",
-    "SKILL.md": "7fd4ca315efe807a4394f2ae0cb46137833a9ca8114e64f5198de3d3c6ece9ef"
+    "references/problem-solving.md": "3853ade4e6f33e0d91795b01260d89e38364b1367fa4afdb6b9129f4273a70fe",
+    "references/review.md": "3ef844d260491fe714bdc2092ec98a532f050d0cf096f3880d2808249be0bef5",
+    "references/teaching.md": "75180899bc3298db580644c7f9e4c69ab15fe6fe43eda1e409ad2435d87cb36b",
+    "SKILL.md": "897491495a15699e87171328edee638137d37c7a10ccfadf36ddf0d026878ed2"
   },
   "release_maintenance": {
-    "date": "2026-10-20",
-    "change": "Normalized text to LF line endings and removed extra blank lines at EOF; teaching instructions unchanged.",
-    "changed_files": [
-      "lecture-tutor/agents/openai.yaml",
-      "lecture-tutor/SKILL.md"
-    ]
+    "date": "2026-12-09",
+    "change": "Course-material scope and coverage, short prerequisites, and focused follow-up.",
+    "behavior_checks": "Manual review of four scenarios in validation/trial-002/requests.json; historical model trials cover v0.1.0."
   }
 }
